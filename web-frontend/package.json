@@ -15,7 +15,7 @@
     "@datadog/browser-rum-react": "6.28.1",
     "react": "^19.1.5",
     "react-dom": "^19.1.5",
-    "react-router": "^7.18.4",
+    "react-router": "^7.18.5",
     "tailwindcss": "^4.1.18",
     "vite-envs": "^4.6.2"
   },
