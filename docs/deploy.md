@@ -22,3 +22,7 @@ Stickerlandia will support both serverless and container-based platforms, self-h
 | Kubernetes | Generic Kubernetes deployment | K8S Manifests | Kafka | MinIO | PostgreSQL | Ingress Controller | SSL termination, path routing (No native OIDC) |
 
 
+
+## Prerequisites
+
+For AWS deployment variants that build container images locally (for example, local CDK deploys), Docker Desktop — or a compatible container runtime — must be installed and running before you deploy. If Docker is not running, the deployment can fail while building or pushing images.
